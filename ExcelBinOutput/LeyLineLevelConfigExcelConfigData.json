@@ -3190,5 +3190,233 @@
     ],
     "ONIMOHKANPO": "2791321973562910836",
     "monsterSpecialDescTextMapHash": 3675939408
+  },
+  {
+    "ONIMOHKANPO": "14816639441943683056",
+    "monsterSpecialMechanicNameTextMapHash": [
+      1174094485,
+      1794330441,
+      2514965102,
+      616912541,
+      3246353019
+    ],
+    "levelNameTextMapHash": 1651924522,
+    "monsterSpecialDescTextMapHash": 1370443720,
+    "tagType": [
+      "Advantage",
+      "None",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      1083703023,
+      568188681,
+      2014140033
+    ],
+    "id": 1013041,
+    "levelMaxDescriptionTextMapHash": [
+      1013264302,
+      2165760606,
+      982669113,
+      3307080579,
+      788321262
+    ],
+    "specialMonsterIcon": "UI_MonsterIcon_Volkodlak_Whale",
+    "levelMinDescriptionTextMapHash": [
+      1244499529,
+      3622373178,
+      190634641,
+      3640204158,
+      1067815928
+    ]
+  },
+  {
+    "ONIMOHKANPO": "14816639441943683056",
+    "monsterSpecialMechanicNameTextMapHash": [
+      1885277709,
+      1547819945,
+      734362254,
+      2001293205,
+      1343768307
+    ],
+    "levelNameTextMapHash": 3463101370,
+    "monsterSpecialDescTextMapHash": 2006109784,
+    "tagType": [
+      "Advantage",
+      "None",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      2347009631,
+      820323841,
+      75765753
+    ],
+    "id": 1013051,
+    "levelMaxDescriptionTextMapHash": [
+      651140974,
+      2751829662,
+      1618698921,
+      1797614123,
+      3561268814
+    ],
+    "specialMonsterIcon": "UI_MonsterIcon_Volkodlak_Whale",
+    "levelMinDescriptionTextMapHash": [
+      1073270297,
+      2135500514,
+      2876939801,
+      3859405374,
+      3264647112
+    ]
+  },
+  {
+    "ONIMOHKANPO": "14816639441943683056",
+    "monsterSpecialMechanicNameTextMapHash": [
+      2610803557,
+      1913655281,
+      2522242926,
+      1193123365,
+      2980776731
+    ],
+    "levelNameTextMapHash": 3543436010,
+    "monsterSpecialDescTextMapHash": 3277246128,
+    "tagType": [
+      "Advantage",
+      "None",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      2210058911,
+      3109034977,
+      2489174745
+    ],
+    "id": 1013061,
+    "levelMaxDescriptionTextMapHash": [
+      2162364326,
+      655337102,
+      2565542705,
+      3958507235,
+      3022657030
+    ],
+    "specialMonsterIcon": "UI_MonsterIcon_Volkodlak_Whale",
+    "levelMinDescriptionTextMapHash": [
+      1655569177,
+      3753733722,
+      772952793,
+      2746165854,
+      3600843456
+    ]
+  },
+  {
+    "specialMonsterIcon": "UI_MonsterIcon_Chimera_Starlutra",
+    "levelNameTextMapHash": 681456314,
+    "levelMinDescriptionTextMapHash": [
+      3706844889,
+      1424976746,
+      939958945,
+      64572326,
+      2652278544
+    ],
+    "monsterSpecialMechanicNameTextMapHash": [
+      3989149645,
+      4069447553,
+      4210756534,
+      1708345125,
+      77256499
+    ],
+    "id": 1014041,
+    "ONIMOHKANPO": "12434815405951035559",
+    "levelMaxDescriptionTextMapHash": [
+      2544393078,
+      3115625238,
+      1632622241,
+      3359948699,
+      1544844150
+    ],
+    "monsterSpecialDescTextMapHash": 18173616,
+    "tagType": [
+      "Advantage",
+      "Disadvantage",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      3605036719,
+      2581128705,
+      824798137
+    ]
+  },
+  {
+    "specialMonsterIcon": "UI_MonsterIcon_Chimera_Starlutra",
+    "levelNameTextMapHash": 730713954,
+    "levelMinDescriptionTextMapHash": [
+      3015380585,
+      3158634026,
+      186855009,
+      708083382,
+      3810231808
+    ],
+    "monsterSpecialMechanicNameTextMapHash": [
+      3562846917,
+      3022754753,
+      3340799798,
+      280542861,
+      1635013419
+    ],
+    "id": 1014051,
+    "ONIMOHKANPO": "12434815405951035559",
+    "levelMaxDescriptionTextMapHash": [
+      2110520998,
+      4021194478,
+      2224691849,
+      2757236555,
+      3874495390
+    ],
+    "monsterSpecialDescTextMapHash": 240329328,
+    "tagType": [
+      "Advantage",
+      "Disadvantage",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      1131652631,
+      4201874241,
+      3830577033
+    ]
+  },
+  {
+    "specialMonsterIcon": "UI_MonsterIcon_Chimera_Starlutra",
+    "levelNameTextMapHash": 1308986994,
+    "levelMinDescriptionTextMapHash": [
+      2286431209,
+      4047217290,
+      327888633,
+      3586115406,
+      4144949808
+    ],
+    "monsterSpecialMechanicNameTextMapHash": [
+      3999999781,
+      2253722409,
+      1812526758,
+      761523021,
+      4214687459
+    ],
+    "id": 1014061,
+    "ONIMOHKANPO": "12434815405951035559",
+    "levelMaxDescriptionTextMapHash": [
+      42664710,
+      3812529926,
+      3368314681,
+      1687169019,
+      2000313246
+    ],
+    "monsterSpecialDescTextMapHash": 3379573736,
+    "tagType": [
+      "Advantage",
+      "Disadvantage",
+      "None"
+    ],
+    "recommendedLevelMechanicTextMapHash": [
+      1241929431,
+      3091121889,
+      897425073
+    ]
   }
 ]
